@@ -1,0 +1,14 @@
+{
+  "name": "business-growth-bridge-map-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @bridge-map/web",
+    "build": "npm run build -w @bridge-map/web",
+    "preview": "npm run preview -w @bridge-map/web"
+  }
+}
